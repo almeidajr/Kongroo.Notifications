@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="template.yaml" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Kongroo.Identity.Contracts/Kongroo.Identity.Contracts.csproj" />
     <Project Path="src/Kongroo.Notifications/Kongroo.Notifications.csproj" />
